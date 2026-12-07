@@ -561,3 +561,413 @@
                 <button class="filter-btn" onclick="filterGallery('branding', this)">Signage & Branding</button>
                 <button class="filter-btn" onclick="filterGallery('marketing', this)">Digital Marketing</button>
             </div>
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="gallerySearch" placeholder="Search work (e.g. Catalog, Box)..." onkeyup="searchGallery()">
+            </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Item 1 -->
+            <div class="gallery-card" data-category="print" data-title="annual report corporate catalog journal" onclick="openModal('Annual Corporate Journal', 'Commercial Press', 'High-volume corporate catalog and journal press run finished with thermal matte lamination and gold foil accents.', 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80')">
+                <div class="gallery-img-container">
+                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=600&q=80" alt="Catalog Print">
+                    <span class="gallery-badge">Commercial Press</span>
+                </div>
+                <div class="gallery-card-body">
+                    <h4>Annual Corporate Journal</h4>
+                    <p>High-volume catalog press run with thermal matte lamination and gold foil accents.</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="gallery-card" data-category="packaging" data-title="custom duplex product packaging box cosmetic" onclick="openModal('Luxury Cosmetic Packaging', 'Packaging', 'Precision die-cut product box crafted from high-density duplex board with embossed branding.', 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80')">
+                <div class="gallery-img-container">
+                    <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80" alt="Packaging Box">
+                    <span class="gallery-badge">Packaging</span>
+                </div>
+                <div class="gallery-card-body">
+                    <h4>Luxury Cosmetic Packaging</h4>
+                    <p>Precision die-cut product box designed for retail visibility and product security.</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="gallery-card" data-category="branding" data-title="3d led acrylic signboard outdoor venue" onclick="openModal('3D LED Acrylic Signboard', 'Outdoor Media', 'Weather-resistant aluminum composite and laser-cut acrylic storefront signage with high-glow LED illumination.', 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80')">
+                <div class="gallery-img-container">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=600&q=80" alt="Signboard">
+                    <span class="gallery-badge">Outdoor Media</span>
+                </div>
+                <div class="gallery-card-body">
+                    <h4>3D LED Acrylic Signboard</h4>
+                    <p>Weather-resistant storefront branding built for long-distance night visibility.</p>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="gallery-card" data-category="print" data-title="brochure flyer marketing corporate trifold" onclick="openModal('Tri-Fold Corporate Brochure', 'Commercial Press', 'Vibrant full-color offset printed marketing brochure with crisp tri-fold scoring and aqueous finish.', 'https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=800&q=80')">
+                <div class="gallery-img-container">
+                    <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=600&q=80" alt="Brochure Print">
+                    <span class="gallery-badge">Commercial Press</span>
+                </div>
+                <div class="gallery-card-body">
+                    <h4>Tri-Fold Corporate Brochure</h4>
+                    <p>Vibrant color reproduction for corporate promotional events and product launches.</p>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="gallery-card" data-category="packaging" data-title="rigid luxury gift box packaging custom" onclick="openModal('Rigid Corporate Gift Set', 'Packaging', 'Bespoke magnetic rigid gift boxes wrapped in textured paper with silver foil stamping.', 'https://images.unsplash.com/photo-1513885045260-6b3086b24c17?auto=format&fit=crop&w=800&q=80')">
+                <div class="gallery-img-container">
+                    <img src="https://images.unsplash.com/photo-1513885045260-6b3086b24c17?auto=format&fit=crop&w=600&q=80" alt="Gift Box">
+                    <span class="gallery-badge">Packaging</span>
+                </div>
+                <div class="gallery-card-body">
+                    <h4>Rigid Corporate Gift Set</h4>
+                    <p>Bespoke magnetic gift boxes built for high-end corporate hampers and VIP merchandise.</p>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="gallery-card" data-category="branding" data-title="flex banner exhibition backdrop display" onclick="openModal('Exhibition Flex Backdrop', 'Outdoor Media', 'Large-format eco-solvent and star flex display banners engineered for trade shows, expos, and corporate stages.', 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80')">
+                <div class="gallery-img-container">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=600&q=80" alt="Event Banner">
+                    <span class="gallery-badge">Outdoor Media</span>
+                </div>
+                <div class="gallery-card-body">
+                    <h4>Exhibition Flex Backdrop</h4>
+                    <p>Large format display banners engineered for trade shows, expos, and stage setups.</p>
+                </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="gallery-card" data-category="marketing" data-title="social media branding campaign graphics" onclick="openModal('Social Media Brand Strategy', 'Digital Marketing', 'Comprehensive online visual branding, promotional campaign graphics, and search engine optimization.', 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80')">
+                <div class="gallery-img-container">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Digital Campaign">
+                    <span class="gallery-badge">Digital Marketing</span>
+                </div>
+                <div class="gallery-card-body">
+                    <h4>Social Media Brand Strategy</h4>
+                    <p>Comprehensive online visual branding, promotional video ads, and SEO optimization.</p>
+                </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="gallery-card" data-category="print" data-title="stationery business card letterhead envelope" onclick="openModal('Executive Stationery Suite', 'Commercial Press', 'Coordinated business cards, letterheads, envelopes, and presentation folders on textured cotton stock.', 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80')">
+                <div class="gallery-img-container">
+                    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=80" alt="Corporate Stationery">
+                    <span class="gallery-badge">Commercial Press</span>
+                </div>
+                <div class="gallery-card-body">
+                    <h4>Executive Stationery Suite</h4>
+                    <p>Premium business cards, letterheads, customized envelopes, and presentation folders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Leadership & Team Section -->
+    <section id="team">
+        <div class="section-header">
+            <h2>Meet Our Leadership & Team</h2>
+            <p>The dedicated leadership, creative minds, and operational specialists behind Swabhiman Multipurpose.</p>
+        </div>
+
+        <div class="team-grid">
+            <!-- 1. CEO -->
+            <div class="team-card">
+                <div class="team-avatar">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Chief Executive Officer">
+                </div>
+                <h3>Chief Executive Officer</h3>
+                <span class="team-role">CEO</span>
+                <p>Guiding long-term corporate vision, strategic growth, and executive partnerships across Nepal.</p>
+                <div class="team-socials">
+                    <a href="tel:+9779856080055" title="Call"><i class="fa-solid fa-phone"></i></a>
+                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- 2. Managing Director -->
+            <div class="team-card">
+                <div class="team-avatar">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80" alt="Managing Director">
+                </div>
+                <h3>Managing Director</h3>
+                <span class="team-role">Managing Director</span>
+                <p>Overseeing daily agency operations, client relations, and full-service project execution.</p>
+                <div class="team-socials">
+                    <a href="tel:+9779806590061" title="Call"><i class="fa-solid fa-phone"></i></a>
+                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- 3. Production Manager -->
+            <div class="team-card">
+                <div class="team-avatar">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80" alt="Production Manager">
+                </div>
+                <h3>Production Manager</h3>
+                <span class="team-role">Production Manager</span>
+                <p>Managing CTP plate calibration, color proofing, and high-speed offset & digital press workflows.</p>
+                <div class="team-socials">
+                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- 4. Designer -->
+            <div class="team-card">
+                <div class="team-avatar">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Designer">
+                </div>
+                <h3>Creative Designer</h3>
+                <span class="team-role">Designer</span>
+                <p>Crafting brand identities, structural packaging die-lines, print layouts, and digital visuals.</p>
+                <div class="team-socials">
+                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- 5. Accountant -->
+            <div class="team-card">
+                <div class="team-avatar">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80" alt="Accountant">
+                </div>
+                <h3>Accountant</h3>
+                <span class="team-role">Accountant</span>
+                <p>Handling financial records, client billing, taxation compliance, and vendor procurement.</p>
+                <div class="team-socials">
+                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- 6. Office Assistant -->
+            <div class="team-card">
+                <div class="team-avatar">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Office Assistant">
+                </div>
+                <h3>Office Assistant</h3>
+                <span class="team-role">Office Assistant</span>
+                <p>Supporting front-desk coordination, dispatch logistics, and smooth day-to-day office administration.</p>
+                <div class="team-socials">
+                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vacancy Announcement Section (Informational Only) -->
+    <section id="careers">
+        <div class="section-header">
+            <h2>Vacancy Announcement</h2>
+            <p>Current career opportunity at Swabhiman Multipurpose Pvt. Ltd., Kathmandu.</p>
+        </div>
+
+        <div class="vacancy-container">
+            <div class="vacancy-card">
+                <div class="vacancy-header">
+                    <div class="vacancy-info">
+                        <h3>Marketing & Client Relations Executive <span class="vacancy-badge">Open Position</span></h3>
+                    </div>
+                </div>
+
+                <div class="vacancy-meta">
+                    <span><i class="fa-solid fa-briefcase"></i> Full-Time</span>
+                    <span><i class="fa-solid fa-location-dot"></i> Anamnagar-32, Kathmandu</span>
+                    <span><i class="fa-solid fa-clock"></i> Experience: 1+ Year Preferred</span>
+                </div>
+
+                <div class="vacancy-info">
+                    <p>We are seeking a proactive and articulate <strong>Marketing & Client Relations Executive</strong> to manage corporate print & branding accounts, prepare client quotations, coordinate with our design and production teams, and expand business relationships across Kathmandu.</p>
+                </div>
+
+                <div class="vacancy-email-box">
+                    <div class="vacancy-email-text">
+                        <h4><i class="fa-solid fa-envelope-open-text text-primary"></i> How to Apply</h4>
+                        <p>Interested candidates are requested to send their updated <strong>CV and supporting documents</strong> directly via email to <a href="mailto:smultip78@gmail.com?subject=Application%20for%20Marketing%20%26%20Client%20Relations%20Executive">smultip78@gmail.com</a> mentioning the position title in the subject line.</p>
+                    </div>
+                    <a href="mailto:smultip78@gmail.com?subject=Application%20for%20Marketing%20%26%20Client%20Relations%20Executive" class="btn btn-primary">
+                        <i class="fa-solid fa-paper-plane"></i> Send CV via Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Lightbox for Gallery Image Preview -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeModal('projectModal')">&times;</button>
+            <img class="modal-img" id="m-img" src="" alt="Project Image">
+            <div>
+                <span class="badge" id="m-category">Category</span>
+                <h3 id="m-title" style="font-size: 1.6rem; font-weight: 800; margin: 0.5rem 0 1rem;">Title</h3>
+                <p id="m-desc" style="color: var(--gray); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.7;">Project overview.</p>
+                <a href="#contact" onclick="closeModal('projectModal')" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Get In Touch With Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Clean Contact Section (Without Form) -->
+    <section id="contact">
+        <div class="contact-banner">
+            <span class="about-badge-dark"><i class="fa-solid fa-headset"></i> Get In Touch</span>
+            <h3>Let's Build Your Vision</h3>
+            <p>Visit our office in Anamnagar, Kathmandu or reach out directly by phone, WhatsApp, or email.</p>
+            
+            <div class="contact-cards-grid">
+                <div class="contact-detail-box">
+                    <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div>
+                        <strong style="font-size: 1.05rem;">Press Address</strong>
+                        <p style="color: var(--gray); font-size: 0.95rem; margin-top: 4px;">Anamnagar-32, Kathmandu, Nepal</p>
+                    </div>
+                </div>
+                <div class="contact-detail-box">
+                    <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div>
+                        <strong style="font-size: 1.05rem;">Call / WhatsApp</strong>
+                        <p style="color: var(--gray); font-size: 0.95rem; margin-top: 4px;">+977-9856080055<br>+977-9806590061</p>
+                    </div>
+                </div>
+                <div class="contact-detail-box">
+                    <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div>
+                        <strong style="font-size: 1.05rem;">Email Us</strong>
+                        <p style="color: var(--gray); font-size: 0.95rem; margin-top: 4px;"><a href="mailto:smultip78@gmail.com" style="color: var(--primary); text-decoration: none; font-weight: 600;">smultip78@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Swabhiman Multipurpose Private Limited. All rights reserved.</p>
+    </footer>
+
+    <!-- Interactive JS Engine -->
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+
+        // 1. Expand Service Details Toggle
+        function toggleService(id, btn) {
+            const el = document.getElementById(id);
+            const isVisible = el.classList.contains('active');
+            
+            document.querySelectorAll('.service-details').forEach(d => d.classList.remove('active'));
+            document.querySelectorAll('.service-expand-btn span').forEach(s => s.innerText = 'View Full Breakdown');
+            
+            if (!isVisible) {
+                el.classList.add('active');
+                btn.querySelector('span').innerText = 'Hide Details';
+            }
+        }
+
+        // 2. Interactive Workflow Step Switcher Data
+        const workflowData = {
+            1: {
+                title: '<i class="fa-solid fa-comments text-primary"></i> 1. Requirement & Strategy',
+                desc: 'We analyze your requirements, target audience, quantity needs, paper stock GSM, and packaging box dimensions to curate a cost-effective estimate.',
+                list: ['Free sample paper stock comparison', 'Structural box dimension strategy', 'Cost optimization plan'],
+                img: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80'
+            },
+            2: {
+                title: '<i class="fa-solid fa-pen-ruler text-primary"></i> 2. Graphic Design & Prototyping',
+                desc: 'Our design team prepares vector layouts, packaging die-lines, and digital 3D soft proofs for visual layout confirmation before printing.',
+                list: ['CMYK Color Profile Calibration', 'High-Resolution Vector Graphics', '3D Packaging Die-cut Mockup'],
+                img: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80'
+            },
+            3: {
+                title: '<i class="fa-solid fa-sliders text-primary"></i> 3. Pre-Press & CTP Plate Output',
+                desc: 'Computer-to-Plate (CTP) technology transfers artwork onto aluminum plates with micron-level precision to guarantee crisp print reproduction.',
+                list: ['Laser CTP Plate Thermal Imaging', 'Pantone Color Code Matching', 'Paper Stock Pre-Conditioning'],
+                img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80'
+            },
+            4: {
+                title: '<i class="fa-solid fa-print text-primary"></i> 4. High-Speed Offset & Digital Print',
+                desc: 'High-speed multi-color offset and digital presses execute your job with automated color density control and continuous quality monitoring.',
+                list: ['Automated Ink Density Measurement', 'Multi-Color Synchronized Printing', 'Low-Volume & High-Volume Flexibility'],
+                img: 'https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=800&q=80'
+            },
+            5: {
+                title: '<i class="fa-solid fa-truck-ramp-box text-primary"></i> 5. Post-Press Finishing & Delivery',
+                desc: 'Precision binding, die-cutting, foil stamping, lamination, and quality inspection before prompt delivery across Nepal.',
+                list: ['Gloss/Matte Lamination & Foil Stamping', 'Perfect Binding & Die-Cut Folding', 'Quality Inspection & Doorstep Delivery'],
+                img: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80'
+            }
+        };
+
+        function switchWorkflowStep(stepNum) {
+            const tabs = document.querySelectorAll('.step-tab');
+            tabs.forEach((tab, index) => {
+                if (index + 1 === stepNum) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+            });
+
+            const data = workflowData[stepNum];
+            document.getElementById('wf-title').innerHTML = data.title;
+            document.getElementById('wf-desc').innerText = data.desc;
+            document.getElementById('wf-image').src = data.img;
+
+            const listEl = document.getElementById('wf-list');
+            listEl.innerHTML = data.list.map(item => `<li><i class="fa-solid fa-circle-check"></i> ${item}</li>`).join('');
+        }
+
+        // 3. Dynamic Gallery Filtering & Search
+        function filterGallery(category, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const cards = document.querySelectorAll('.gallery-card');
+            cards.forEach(card => {
+                const cardCat = card.getAttribute('data-category');
+                if (category === 'all' || cardCat === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function searchGallery() {
+            const query = document.getElementById('gallerySearch').value.toLowerCase();
+            const cards = document.querySelectorAll('.gallery-card');
+
+            cards.forEach(card => {
+                const title = card.getAttribute('data-title').toLowerCase();
+                if (title.includes(query)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // 4. Gallery Modal Lightbox
+        function openModal(title, category, desc, img) {
+            document.getElementById('m-title').innerText = title;
+            document.getElementById('m-category').innerText = category;
+            document.getElementById('m-desc').innerText = desc;
+            document.getElementById('m-img').src = img;
+            document.getElementById('projectModal').classList.add('active');
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+        }
+
+        // Close modals on outside click
+        window.addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-overlay')) {
+                e.target.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
