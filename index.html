@@ -46,7 +46,7 @@
 
         /* Hero Section */
         .hero { padding: 10rem 2rem 6rem; background: radial-gradient(circle at 80% 20%, #1e3a8a 0%, #0f172a 70%); color: var(--white); text-align: center; position: relative; overflow: hidden; }
-        .hero::before { content: ''; position: absolute; inset: 0; background: url('https://images.unsplash.com/photo-1562564018-723a61c8dbe3?auto=format&fit=crop&w=1800&q=80') center/cover; opacity: 0.08; pointer-events: none; }
+        .hero::before { content: ''; position: absolute; inset: 0; background: url('https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1800&q=80') center/cover; opacity: 0.08; pointer-events: none; }
         .hero-content { max-width: 900px; margin: 0 auto; position: relative; z-index: 2; }
         
         .badge { background: rgba(96, 165, 250, 0.15); color: var(--accent-light); padding: 0.45rem 1.3rem; border-radius: 50px; font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: inline-flex; align-items: center; gap: 8px; margin-bottom: 1.4rem; border: 1px solid rgba(96, 165, 250, 0.3); }
@@ -59,8 +59,6 @@
         .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(37, 99, 235, 0.5); }
         .btn-secondary { background: rgba(255, 255, 255, 0.1); color: var(--white); border: 1px solid rgba(255, 255, 255, 0.2); }
         .btn-secondary:hover { background: rgba(255, 255, 255, 0.2); transform: translateY(-3px); }
-        .btn-outline { background: transparent; border: 2px solid var(--primary); color: var(--primary); padding: 0.65rem 1.4rem; border-radius: 50px; font-weight: 700; cursor: pointer; transition: var(--transition); display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-size: 0.9rem; }
-        .btn-outline:hover { background: var(--primary); color: var(--white); }
 
         /* Section Layouts */
         section { padding: 5.5rem 2rem; max-width: 1280px; margin: 0 auto; }
@@ -68,18 +66,34 @@
         .section-header h2 { font-size: 2.35rem; font-weight: 800; margin-bottom: 0.7rem; letter-spacing: -0.5px; }
         .section-header p { color: var(--gray); font-size: 1.05rem; max-width: 650px; margin: 0 auto; }
 
-        /* About Us Section Styles */
-        .about-card-container { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; background: var(--white); padding: 3.5rem; border-radius: 30px; border: 1px solid var(--light-gray); box-shadow: var(--shadow-lg); }
-        .about-text-content h3 { font-size: 1.95rem; font-weight: 800; margin-bottom: 1.2rem; line-height: 1.3; }
-        .about-text-content p { color: var(--gray); font-size: 1rem; margin-bottom: 1.4rem; line-height: 1.7; }
+        /* Enhanced Eye-Catchy About Us Section */
+        .about-wrapper { background: var(--white); border-radius: 32px; padding: 4rem 3.5rem; border: 1px solid var(--light-gray); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+        .about-wrapper::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: linear-gradient(90deg, var(--primary), var(--accent), var(--emerald)); }
         
-        .about-highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; }
-        .highlight-item { display: flex; gap: 12px; align-items: flex-start; }
-        .highlight-item i { background: rgba(37, 99, 235, 0.1); color: var(--primary); padding: 12px; border-radius: 12px; font-size: 1.15rem; }
-        .highlight-item h4 { font-size: 0.98rem; font-weight: 700; margin-bottom: 2px; }
-        .highlight-item p { font-size: 0.85rem; color: var(--gray); margin: 0; }
+        .about-top-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3.5rem; align-items: center; margin-bottom: 3rem; }
+        .about-badge-dark { background: rgba(30, 64, 175, 0.1); color: var(--primary); padding: 0.45rem 1.2rem; border-radius: 50px; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; display: inline-flex; align-items: center; gap: 8px; margin-bottom: 1.2rem; }
+        .about-text-content h3 { font-size: 2.15rem; font-weight: 800; margin-bottom: 1.2rem; line-height: 1.25; color: var(--dark); }
+        .about-text-content h3 span { color: var(--primary); }
+        .about-text-content p { color: var(--gray); font-size: 1.02rem; margin-bottom: 1.3rem; line-height: 1.75; }
 
-        .about-image-stack img { width: 100%; height: 420px; object-fit: cover; border-radius: 20px; box-shadow: var(--shadow-lg); }
+        .mission-vision-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 1.8rem; }
+        .mv-box { background: var(--light); padding: 1.4rem; border-radius: 18px; border: 1px solid var(--light-gray); transition: var(--transition); }
+        .mv-box:hover { border-color: var(--primary); background: var(--white); transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.04); }
+        .mv-box h4 { font-size: 1.05rem; font-weight: 800; color: var(--dark); margin-bottom: 0.4rem; display: flex; align-items: center; gap: 8px; }
+        .mv-box h4 i { color: var(--primary); }
+        .mv-box p { font-size: 0.88rem; color: var(--gray); margin: 0; line-height: 1.55; }
+
+        .about-visual-col { display: flex; flex-direction: column; gap: 1.2rem; }
+        .about-main-img { width: 100%; height: 320px; object-fit: cover; border-radius: 22px; box-shadow: var(--shadow-lg); }
+        .about-sub-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+        .about-sub-imgs img { width: 100%; height: 150px; object-fit: cover; border-radius: 16px; box-shadow: 0 8px 18px rgba(0,0,0,0.08); }
+
+        .about-pillars-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; padding-top: 2.5rem; border-top: 1px solid var(--light-gray); }
+        .pillar-card { display: flex; gap: 14px; align-items: flex-start; padding: 1.2rem; border-radius: 18px; background: var(--light); border: 1px solid transparent; transition: var(--transition); }
+        .pillar-card:hover { background: var(--white); border-color: var(--accent-light); transform: translateY(-4px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .pillar-icon { width: 48px; height: 48px; border-radius: 14px; background: linear-gradient(135deg, var(--primary), var(--accent)); color: var(--white); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+        .pillar-card h4 { font-size: 1rem; font-weight: 800; margin-bottom: 4px; color: var(--dark); }
+        .pillar-card p { font-size: 0.85rem; color: var(--gray); margin: 0; line-height: 1.5; }
 
         /* Services Grid & Interactive Cards */
         .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(275px, 1fr)); gap: 2rem; }
@@ -104,20 +118,17 @@
         .service-details { display: none; margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px dashed var(--light-gray); font-size: 0.88rem; color: var(--gray); }
         .service-details.active { display: block; animation: fadeIn 0.4s ease; }
 
-        /* Items / Print Products Catalog Section */
+        /* Clean Items / Print Products Catalog Section */
         .items-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem; }
-        .item-card { background: var(--white); border-radius: 22px; overflow: hidden; border: 1px solid var(--light-gray); box-shadow: 0 8px 20px rgba(0,0,0,0.04); transition: var(--transition); display: flex; flex-direction: column; justify-content: space-between; }
+        .item-card { background: var(--white); border-radius: 22px; overflow: hidden; border: 1px solid var(--light-gray); box-shadow: 0 8px 20px rgba(0,0,0,0.04); transition: var(--transition); display: flex; flex-direction: column; }
         .item-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--accent-light); }
-        .item-img-wrap { position: relative; height: 200px; overflow: hidden; }
+        .item-img-wrap { position: relative; height: 210px; overflow: hidden; }
         .item-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
         .item-card:hover .item-img-wrap img { transform: scale(1.06); }
         .item-category-tag { position: absolute; top: 12px; left: 12px; background: var(--primary); color: var(--white); font-size: 0.72rem; font-weight: 700; padding: 4px 12px; border-radius: 50px; text-transform: uppercase; }
-        .item-body { padding: 1.5rem; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
-        .item-body h3 { font-size: 1.18rem; font-weight: 700; margin-bottom: 0.5rem; }
-        .item-body p { color: var(--gray); font-size: 0.88rem; margin-bottom: 1rem; }
-        .item-specs { background: var(--light); padding: 0.8rem 1rem; border-radius: 12px; font-size: 0.82rem; color: var(--dark); margin-bottom: 1.2rem; border: 1px solid var(--light-gray); }
-        .item-specs div { display: flex; justify-content: space-between; margin-bottom: 4px; }
-        .item-specs div:last-child { margin-bottom: 0; }
+        .item-body { padding: 1.6rem; }
+        .item-body h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .item-body p { color: var(--gray); font-size: 0.9rem; margin: 0; line-height: 1.6; }
 
         /* Dynamic Production Workflow Interactive Section */
         .workflow-container { background: var(--white); border-radius: 30px; padding: 3.5rem 2.5rem; border: 1px solid var(--light-gray); box-shadow: var(--shadow-lg); }
@@ -138,7 +149,7 @@
         .workflow-text ul li i { color: var(--emerald); font-size: 1.1rem; }
         .workflow-img img { width: 100%; height: 320px; object-fit: cover; border-radius: 16px; box-shadow: var(--shadow-lg); display: block; }
 
-        /* Dynamic Work Gallery Section */
+        /* Clean Dynamic Work Gallery Section */
         .gallery-controls { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 2.5rem; flex-wrap: wrap; }
         .portfolio-filters { display: flex; gap: 0.8rem; flex-wrap: wrap; }
         .filter-btn { background: var(--white); border: 1px solid var(--light-gray); padding: 0.65rem 1.4rem; border-radius: 50px; font-weight: 600; cursor: pointer; transition: var(--transition); font-size: 0.88rem; }
@@ -152,18 +163,17 @@
         .gallery-card { background: var(--white); border-radius: 20px; overflow: hidden; border: 1px solid var(--light-gray); box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: var(--transition); cursor: pointer; }
         .gallery-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
         
-        .gallery-img-container { position: relative; height: 230px; overflow: hidden; }
+        .gallery-img-container { position: relative; height: 235px; overflow: hidden; }
         .gallery-img-container img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
         .gallery-card:hover .gallery-img-container img { transform: scale(1.08); }
 
         .gallery-badge { position: absolute; top: 1rem; right: 1rem; background: rgba(15, 23, 42, 0.75); backdrop-filter: blur(8px); color: var(--white); padding: 0.35rem 0.9rem; border-radius: 50px; font-size: 0.73rem; font-weight: 700; text-transform: uppercase; }
 
         .gallery-card-body { padding: 1.5rem; }
-        .gallery-card-body h4 { font-size: 1.12rem; font-weight: 700; margin-bottom: 0.5rem; }
-        .gallery-card-body p { color: var(--gray); font-size: 0.87rem; margin-bottom: 1rem; }
-        .gallery-meta { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--primary); font-weight: 700; border-top: 1px solid var(--light-gray); padding-top: 0.8rem; }
+        .gallery-card-body h4 { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .gallery-card-body p { color: var(--gray); font-size: 0.9rem; margin: 0; line-height: 1.6; }
 
-        /* Our Team Section (3-column balanced layout for 6 members) */
+        /* Our Team Section */
         .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
         .team-card { background: var(--white); border-radius: 24px; padding: 2.2rem 1.8rem; text-align: center; border: 1px solid var(--light-gray); box-shadow: 0 10px 25px rgba(0,0,0,0.04); transition: var(--transition); }
         .team-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: var(--accent-light); }
@@ -177,7 +187,7 @@
         .team-socials a { width: 34px; height: 34px; border-radius: 50%; background: var(--light); color: var(--dark); display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 0.85rem; transition: var(--transition); }
         .team-socials a:hover { background: var(--primary); color: var(--white); }
 
-        /* Vacancy Announcement Section (Informational Email Instructions) */
+        /* Vacancy Announcement Section */
         .vacancy-container { background: var(--white); border-radius: 30px; padding: 3.5rem; border: 1px solid var(--light-gray); box-shadow: var(--shadow-lg); }
         .vacancy-card { padding: 2.5rem; background: var(--light); border-radius: 22px; border: 1px solid var(--light-gray); transition: var(--transition); }
         .vacancy-card:hover { border-color: var(--primary); background: var(--white); box-shadow: 0 12px 28px rgba(0,0,0,0.06); }
@@ -198,18 +208,18 @@
         .modal-overlay { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(8px); display: none; justify-content: center; align-items: center; z-index: 2000; padding: 2rem; }
         .modal-overlay.active { display: flex; animation: fadeIn 0.3s ease; }
         
-        .modal-card { background: var(--white); border-radius: 24px; max-width: 900px; width: 100%; max-height: 90vh; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2rem; position: relative; }
+        .modal-card { background: var(--white); border-radius: 24px; max-width: 850px; width: 100%; max-height: 90vh; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2rem; position: relative; align-items: center; }
         .modal-close { position: absolute; top: 1.2rem; right: 1.2rem; background: var(--light-gray); border: none; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; }
-        .modal-img { width: 100%; height: 100%; min-height: 300px; object-fit: cover; border-radius: 16px; }
+        .modal-img { width: 100%; height: 100%; min-height: 280px; object-fit: cover; border-radius: 16px; }
         
-        /* Contact Section */
-        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; background: var(--white); padding: 3.5rem; border-radius: 30px; box-shadow: var(--shadow-lg); border: 1px solid var(--light-gray); }
-        .info-item { display: flex; gap: 1.2rem; margin-bottom: 1.8rem; }
-        .info-icon { width: 50px; height: 50px; background: rgba(37, 99, 235, 0.1); color: var(--primary); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
-        
-        .form-group { margin-bottom: 1.2rem; }
-        .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 0.95rem 1.2rem; border: 1px solid var(--light-gray); border-radius: 12px; outline: none; transition: var(--transition); font-size: 0.95rem; background: var(--white); }
-        .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--primary); box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15); }
+        /* Clean Contact Card Section (Without Form) */
+        .contact-banner { background: var(--white); padding: 3.5rem; border-radius: 30px; box-shadow: var(--shadow-lg); border: 1px solid var(--light-gray); text-align: center; }
+        .contact-banner h3 { font-size: 2rem; font-weight: 800; margin-bottom: 0.8rem; }
+        .contact-banner > p { color: var(--gray); font-size: 1.05rem; max-width: 600px; margin: 0 auto 2.5rem; }
+        .contact-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.8rem; text-align: left; }
+        .contact-detail-box { display: flex; gap: 1.2rem; align-items: flex-start; padding: 1.6rem; background: var(--light); border-radius: 20px; border: 1px solid var(--light-gray); transition: var(--transition); }
+        .contact-detail-box:hover { border-color: var(--primary); background: var(--white); transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+        .info-icon { width: 52px; height: 52px; background: rgba(37, 99, 235, 0.1); color: var(--primary); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.35rem; flex-shrink: 0; }
 
         footer { background: var(--dark); color: #94a3b8; text-align: center; padding: 3rem 2rem; margin-top: 5rem; border-top: 1px solid #1e293b; }
 
@@ -217,7 +227,7 @@
         @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
 
         @media (max-width: 960px) {
-            .workflow-content-card, .modal-card, .contact-grid, .about-card-container { grid-template-columns: 1fr; }
+            .workflow-content-card, .modal-card, .about-top-grid, .mission-vision-grid { grid-template-columns: 1fr; }
             .hero h1 { font-size: 2.3rem; }
             .workflow-nav::before { display: none; }
             nav { position: absolute; top: 100%; left: 0; width: 100%; background: var(--white); flex-direction: column; padding: 1.5rem; display: none; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
@@ -245,7 +255,7 @@
                 <a href="#portfolio">Gallery</a>
                 <a href="#team">Our Team</a>
                 <a href="#careers">Vacancy</a>
-                <a href="#contact" class="btn-nav"><i class="fa-solid fa-paper-plane"></i> Quote</a>
+                <a href="#contact" class="btn-nav"><i class="fa-solid fa-phone"></i> Contact</a>
             </nav>
         </div>
     </header>
@@ -263,49 +273,66 @@
         </div>
     </section>
 
-    <!-- About / Information Section -->
+    <!-- Eye-Catchy About Us Section -->
     <section id="about">
-        <div class="about-card-container">
-            <div class="about-text-content">
-                <span class="badge"><i class="fa-solid fa-building"></i> Company Information</span>
-                <h3>Transforming Corporate Visions Into Tangible Media</h3>
-                <p>Operating from <strong>Anamnagar-32, Kathmandu</strong>, Swabhiman Multipurpose Private Limited is a full-service creative press and agency. We specialize in high-precision commercial printing, custom product packaging, outdoor advertising media, and modern digital marketing.</p>
-                <p>Equipped with state-of-the-art CTP plates, offset machinery, and digital presses, we ensure every project delivers flawless ink consistency, crisp text, and vibrant color accuracy across all paper stocks.</p>
-                
-                <div class="about-highlights">
-                    <div class="highlight-item">
-                        <i class="fa-solid fa-shield-halved"></i>
-                        <div>
-                            <h4>Quality Assurance</h4>
-                            <p>Micron-level color proofing and ink calibration.</p>
+        <div class="about-wrapper">
+            <div class="about-top-grid">
+                <div class="about-text-content">
+                    <span class="about-badge-dark"><i class="fa-solid fa-sparkles"></i> Who We Are</span>
+                    <h3>Elevating Nepali Brands Through <span>Precision Print</span> & Creative Strategy</h3>
+                    <p>Headquartered in <strong>Anamnagar-32, Kathmandu</strong>, <strong>Swabhiman Multipurpose Private Limited</strong> is an integrated commercial printing press, packaging manufacturer, and full-service creative marketing agency.</p>
+                    <p>We bridge the gap between compelling digital design and tangible, high-impact print media. Whether producing high-volume corporate publications, bespoke die-cut product packaging, outdoor LED signage, or omni-channel digital campaigns, our team brings craftsmanship and technical precision to every project.</p>
+
+                    <div class="mission-vision-grid">
+                        <div class="mv-box">
+                            <h4><i class="fa-solid fa-bullseye"></i> Our Mission</h4>
+                            <p>To empower businesses across Nepal with world-class print accuracy, innovative packaging, and result-driven brand communication under one roof.</p>
+                        </div>
+                        <div class="mv-box">
+                            <h4><i class="fa-solid fa-eye"></i> Our Vision</h4>
+                            <p>To be Nepal's most trusted creative press partner, recognized for sustainable innovation, modern CTP offset technology, and uncompromising quality.</p>
                         </div>
                     </div>
-                    <div class="highlight-item">
-                        <i class="fa-solid fa-bolt"></i>
-                        <div>
-                            <h4>Rapid Turnaround</h4>
-                            <p>Fast offset and digital press execution.</p>
-                        </div>
-                    </div>
-                    <div class="highlight-item">
-                        <i class="fa-solid fa-box-open"></i>
-                        <div>
-                            <h4>Custom Packaging</h4>
-                            <p>Structural die-cutting and box engineering.</p>
-                        </div>
-                    </div>
-                    <div class="highlight-item">
-                        <i class="fa-solid fa-chart-line"></i>
-                        <div>
-                            <h4>Full Marketing</h4>
-                            <p>Digital strategy, brand guidelines, and SEO.</p>
-                        </div>
+                </div>
+
+                <div class="about-visual-col">
+                    <img class="about-main-img" src="https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&w=800&q=80" alt="Swabhiman Creative & Press Team">
+                    <div class="about-sub-imgs">
+                        <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=500&q=80" alt="Packaging Production">
+                        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=500&q=80" alt="Graphic Design Studio">
                     </div>
                 </div>
             </div>
 
-            <div class="about-image-stack">
-                <img src="https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&w=800&q=80" alt="Swabhiman Press Operations">
+            <div class="about-pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <div>
+                        <h4>Modern CTP & Offset Tech</h4>
+                        <p>Laser plate imaging and automated ink calibration for razor-sharp output.</p>
+                    </div>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <div>
+                        <h4>Bespoke Packaging</h4>
+                        <p>Custom structural die-lines, embossing, Spot UV, and foil finishes.</p>
+                    </div>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <div>
+                        <h4>360° Brand Solutions</h4>
+                        <p>From concept art and social media strategy to outdoor LED signboards.</p>
+                    </div>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <div>
+                        <h4>Reliable Turnaround</h4>
+                        <p>Streamlined workflow ensuring on-schedule delivery across Kathmandu & Nepal.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -412,11 +439,11 @@
         </div>
     </section>
 
-    <!-- Print & Product Items Section -->
+    <!-- Print & Product Items Section (Cleaned without spec boxes or buttons) -->
     <section id="items">
         <div class="section-header">
             <h2>Standard Print & Promotional Items</h2>
-            <p>Browse our popular customizable print items and corporate essentials ready for order.</p>
+            <p>Browse our popular customizable print items and corporate essentials ready for production.</p>
         </div>
 
         <div class="items-grid">
@@ -427,15 +454,8 @@
                     <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=600&q=80" alt="Business Cards">
                 </div>
                 <div class="item-body">
-                    <div>
-                        <h3>Luxury Business Cards</h3>
-                        <p>Thick 350–400 GSM matte/velvet laminated cards with Spot UV or gold foil stamping.</p>
-                        <div class="item-specs">
-                            <div><span>Paper Stock:</span><strong>350 GSM Art Card</strong></div>
-                            <div><span>Min. Order:</span><strong>500 Pieces</strong></div>
-                        </div>
-                    </div>
-                    <a href="#contact" onclick="prefillQuote('Luxury Business Cards (500 pcs)')" class="btn-outline" style="width: 100%; justify-content: center;">Order / Request Rate <i class="fa-solid fa-arrow-right"></i></a>
+                    <h3>Luxury Business Cards</h3>
+                    <p>Thick 350–400 GSM matte or velvet laminated cards with Spot UV, embossing, or metallic gold foil stamping.</p>
                 </div>
             </div>
 
@@ -446,15 +466,8 @@
                     <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80" alt="Packaging Cartons">
                 </div>
                 <div class="item-body">
-                    <div>
-                        <h3>Custom Product Boxes</h3>
-                        <p>Full-color printed duplex & corrugated boxes tailored to your product dimensions.</p>
-                        <div class="item-specs">
-                            <div><span>Board Type:</span><strong>300–400 GSM Duplex</strong></div>
-                            <div><span>Min. Order:</span><strong>1,000 Boxes</strong></div>
-                        </div>
-                    </div>
-                    <a href="#contact" onclick="prefillQuote('Custom Product Boxes (1,000 pcs)')" class="btn-outline" style="width: 100%; justify-content: center;">Order / Request Rate <i class="fa-solid fa-arrow-right"></i></a>
+                    <h3>Custom Product Boxes</h3>
+                    <p>Full-color printed duplex and corrugated boxes custom die-cut to fit your exact retail product dimensions.</p>
                 </div>
             </div>
 
@@ -465,15 +478,8 @@
                     <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=600&q=80" alt="Diaries and Calendars">
                 </div>
                 <div class="item-body">
-                    <div>
-                        <h3>Custom Diaries & Calendars</h3>
-                        <p>Executive leatherette diaries, desk calendars, and wall calendars with company branding.</p>
-                        <div class="item-specs">
-                            <div><span>Inner Stock:</span><strong>80–100 GSM Woodfree</strong></div>
-                            <div><span>Min. Order:</span><strong>100 Sets</strong></div>
-                        </div>
-                    </div>
-                    <a href="#contact" onclick="prefillQuote('Custom Corporate Diaries & Calendars')" class="btn-outline" style="width: 100%; justify-content: center;">Order / Request Rate <i class="fa-solid fa-arrow-right"></i></a>
+                    <h3>Custom Diaries & Calendars</h3>
+                    <p>Executive leatherette diaries, desk calendars, and wall calendars customized with your company branding.</p>
                 </div>
             </div>
 
@@ -484,15 +490,8 @@
                     <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=600&q=80" alt="Flex and Standees">
                 </div>
                 <div class="item-body">
-                    <div>
-                        <h3>Roll-Up Standees & Flex</h3>
-                        <p>Portable aluminum roll-up banners and high-resolution outdoor star flex prints.</p>
-                        <div class="item-specs">
-                            <div><span>Material:</span><strong>Star Flex / PP Synthetic</strong></div>
-                            <div><span>Standard Size:</span><strong>6ft x 2.5ft / Custom</strong></div>
-                        </div>
-                    </div>
-                    <a href="#contact" onclick="prefillQuote('Roll-Up Standees / Flex Banner')" class="btn-outline" style="width: 100%; justify-content: center;">Order / Request Rate <i class="fa-solid fa-arrow-right"></i></a>
+                    <h3>Roll-Up Standees & Flex</h3>
+                    <p>Portable aluminum roll-up display banners and high-resolution weatherproof outdoor star flex prints.</p>
                 </div>
             </div>
         </div>
@@ -547,7 +546,7 @@
         </div>
     </section>
 
-    <!-- Expanded Featured Work Gallery -->
+    <!-- Featured Work Gallery (Cleaned without bottom copies/specs footer) -->
     <section id="portfolio">
         <div class="section-header">
             <h2>Featured Work Gallery</h2>
@@ -562,481 +561,3 @@
                 <button class="filter-btn" onclick="filterGallery('branding', this)">Signage & Branding</button>
                 <button class="filter-btn" onclick="filterGallery('marketing', this)">Digital Marketing</button>
             </div>
-            <div class="search-box">
-                <i class="fa-solid fa-magnifying-glass"></i>
-                <input type="text" id="gallerySearch" placeholder="Search work (e.g. Catalog, Box)..." onkeyup="searchGallery()">
-            </div>
-        </div>
-
-        <div class="gallery-grid" id="galleryGrid">
-            <!-- Item 1 -->
-            <div class="gallery-card" data-category="print" data-title="annual report corporate catalog journal" onclick="openModal('Annual Corporate Journal', 'Commercial Press', '300 GSM Art Card Cover, 120 GSM Matt Inner Pages', 'Perfect Lock Binding with Spot UV Logo', 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80')">
-                <div class="gallery-img-container">
-                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=600&q=80" alt="Catalog Print">
-                    <span class="gallery-badge">Commercial Press</span>
-                </div>
-                <div class="gallery-card-body">
-                    <h4>Annual Corporate Journal</h4>
-                    <p>High-volume catalog press run with thermal matte lamination and gold foil accents.</p>
-                    <div class="gallery-meta">
-                        <span><i class="fa-solid fa-file-lines"></i> 5,000 Copies</span>
-                        <span>View Specs <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Item 2 -->
-            <div class="gallery-card" data-category="packaging" data-title="custom duplex product packaging box cosmetic" onclick="openModal('Luxury Cosmetic Packaging Box', 'Packaging', '350 GSM Swedish Duplex Board', 'Embossed Logo with Custom Die-Cut Inner Tray', 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80')">
-                <div class="gallery-img-container">
-                    <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80" alt="Packaging Box">
-                    <span class="gallery-badge">Packaging</span>
-                </div>
-                <div class="gallery-card-body">
-                    <h4>Luxury Cosmetic Packaging</h4>
-                    <p>Precision die-cut product box designed for retail visibility and product security.</p>
-                    <div class="gallery-meta">
-                        <span><i class="fa-solid fa-box"></i> Custom Die-Cut</span>
-                        <span>View Specs <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Item 3 -->
-            <div class="gallery-card" data-category="branding" data-title="3d led acrylic signboard outdoor venue" onclick="openModal('3D LED Acrylic Board', 'Signage & Branding', 'Heavy-Duty ACP Board with Waterproof Samsung LEDs', 'Laser Cut Acrylic Lettering with High-Glow Finish', 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80')">
-                <div class="gallery-img-container">
-                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=600&q=80" alt="Signboard">
-                    <span class="gallery-badge">Outdoor Media</span>
-                </div>
-                <div class="gallery-card-body">
-                    <h4>3D LED Acrylic Signboard</h4>
-                    <p>Weather-resistant storefront branding built for long-distance night visibility.</p>
-                    <div class="gallery-meta">
-                        <span><i class="fa-solid fa-lightbulb"></i> LED Illuminated</span>
-                        <span>View Specs <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Item 4 -->
-            <div class="gallery-card" data-category="print" data-title="brochure flyer marketing corporate trifold" onclick="openModal('Tri-Fold Marketing Brochure', 'Commercial Press', '220 GSM Gloss Art Paper', 'Double-Sided Offset Print with Aqueous Coating', 'https://images.unsplash.com/photo-1562564018-723a61c8dbe3?auto=format&fit=crop&w=800&q=80')">
-                <div class="gallery-img-container">
-                    <img src="https://images.unsplash.com/photo-1562564018-723a61c8dbe3?auto=format&fit=crop&w=600&q=80" alt="Brochure Print">
-                    <span class="gallery-badge">Commercial Press</span>
-                </div>
-                <div class="gallery-card-body">
-                    <h4>Tri-Fold Corporate Brochure</h4>
-                    <p>Vibrant color reproduction for corporate promotional events and product launches.</p>
-                    <div class="gallery-meta">
-                        <span><i class="fa-solid fa-copy"></i> Tri-Fold Finish</span>
-                        <span>View Specs <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Item 5 -->
-            <div class="gallery-card" data-category="packaging" data-title="rigid luxury gift box packaging custom" onclick="openModal('Rigid Corporate Gift Box', 'Packaging', '1200 GSM Kappa Board wrapped with Textured Paper', 'Silver Foil Stamping & Magnetic Snap Closure', 'https://images.unsplash.com/photo-1513885045260-6b3086b24c17?auto=format&fit=crop&w=800&q=80')">
-                <div class="gallery-img-container">
-                    <img src="https://images.unsplash.com/photo-1513885045260-6b3086b24c17?auto=format&fit=crop&w=600&q=80" alt="Gift Box">
-                    <span class="gallery-badge">Packaging</span>
-                </div>
-                <div class="gallery-card-body">
-                    <h4>Rigid Corporate Gift Set</h4>
-                    <p>Bespoke magnetic gift boxes built for high-end corporate hampers and VIP merchandise.</p>
-                    <div class="gallery-meta">
-                        <span><i class="fa-solid fa-gift"></i> Magnetic Closure</span>
-                        <span>View Specs <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Item 6 -->
-            <div class="gallery-card" data-category="branding" data-title="flex banner exhibition backdrop display" onclick="openModal('Outdoor Event Flex Backdrop', 'Signage & Branding', '440 GSM Heavy Star Flex Material', 'Solvent Ink Weatherproof High-Density Output', 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80')">
-                <div class="gallery-img-container">
-                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=600&q=80" alt="Event Banner">
-                    <span class="gallery-badge">Outdoor Media</span>
-                </div>
-                <div class="gallery-card-body">
-                    <h4>Exhibition Flex Backdrop</h4>
-                    <p>Large format display banners engineered for trade shows, expos, and stage setups.</p>
-                    <div class="gallery-meta">
-                        <span><i class="fa-solid fa-expand"></i> Large Format</span>
-                        <span>View Specs <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Item 7 -->
-            <div class="gallery-card" data-category="marketing" data-title="social media branding campaign graphics" onclick="openModal('Digital Branding & Campaign Assets', 'Digital Marketing', 'Digital High-Resolution Graphics (PNG/SVG/MP4)', 'Omni-channel Social Media & Ad Strategy', 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80')">
-                <div class="gallery-img-container">
-                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Digital Campaign">
-                    <span class="gallery-badge">Digital Marketing</span>
-                </div>
-                <div class="gallery-card-body">
-                    <h4>Social Media Brand Strategy</h4>
-                    <p>Comprehensive online visual branding, promotional video ads, and SEO optimization.</p>
-                    <div class="gallery-meta">
-                        <span><i class="fa-solid fa-chart-pie"></i> Digital Campaign</span>
-                        <span>View Specs <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Item 8 -->
-            <div class="gallery-card" data-category="print" data-title="stationery business card letterhead envelope" onclick="openModal('Executive Corporate Stationery', 'Commercial Press', '350 GSM Cotton Textured Stock & 120 GSM Envelopes', 'Blind Embossing with Metallic Edge Gilding', 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80')">
-                <div class="gallery-img-container">
-                    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=80" alt="Corporate Stationery">
-                    <span class="gallery-badge">Commercial Press</span>
-                </div>
-                <div class="gallery-card-body">
-                    <h4>Executive Stationery Suite</h4>
-                    <p>Premium business cards, letterheads, customized envelopes, and presentation folders.</p>
-                    <div class="gallery-meta">
-                        <span><i class="fa-solid fa-id-card"></i> Textured Finish</span>
-                        <span>View Specs <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Our Leadership & Team Section (6 Specific Roles) -->
-    <section id="team">
-        <div class="section-header">
-            <h2>Meet Our Leadership & Team</h2>
-            <p>The dedicated leadership, creative minds, and operational specialists behind Swabhiman Multipurpose.</p>
-        </div>
-
-        <div class="team-grid">
-            <!-- 1. CEO -->
-            <div class="team-card">
-                <div class="team-avatar">
-                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Chief Executive Officer">
-                </div>
-                <h3>Subash Acharya</h3>
-                <span class="team-role">CEO</span>
-                <p>Guiding long-term corporate vision, strategic growth, and executive partnerships across Nepal.</p>
-                <div class="team-socials">
-                    <a href="tel:+9779856080055" title="Call"><i class="fa-solid fa-phone"></i></a>
-                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
-                </div>
-            </div>
-
-            <!-- 2. Managing Director -->
-            <div class="team-card">
-                <div class="team-avatar">
-                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80" alt="Managing Director">
-                </div>
-                <h3>Divya Bhattarai</h3>
-                <span class="team-role">Managing Director</span>
-                <p>Overseeing daily agency operations, client relations, and full-service project execution.</p>
-                <div class="team-socials">
-                    <a href="tel:+9779806590061" title="Call"><i class="fa-solid fa-phone"></i></a>
-                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
-                </div>
-            </div>
-
-            <!-- 3. Production Manager -->
-            <div class="team-card">
-                <div class="team-avatar">
-                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80" alt="Production Manager">
-                </div>
-                <h3>Roshan Bhattarai</h3>
-                <span class="team-role">Production Manager</span>
-                <p>Managing CTP plate calibration, color proofing, and high-speed offset & digital press workflows.</p>
-                <div class="team-socials">
-                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
-                </div>
-            </div>
-
-            <!-- 4. Designer -->
-            <div class="team-card">
-                <div class="team-avatar">
-                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Designer">
-                </div>
-                <h3>Jiban Rajkarni</h3>
-                <span class="team-role">Designer</span>
-                <p>Crafting brand identities, structural packaging die-lines, print layouts, and digital visuals.</p>
-                <div class="team-socials">
-                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
-                </div>
-            </div>
-
-            <!-- 5. Accountant -->
-            <div class="team-card">
-                <div class="team-avatar">
-                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80" alt="Accountant">
-                </div>
-                <h3>Barsha Kaashyav</h3>
-                <span class="team-role">Accountant</span>
-                <p>Handling financial records, client billing, taxation compliance, and vendor procurement.</p>
-                <div class="team-socials">
-                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
-                </div>
-            </div>
-
-            <!-- 6. Marketing -->
-            <div class="team-card">
-                <div class="team-avatar">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Office Assistant">
-                </div>
-                <h3>Bhanu Bhushal</h3>
-                <span class="team-role">Marketing</span>
-                <p>Supporting front-desk coordination, dispatch logistics, and smooth day-to-day office administration.</p>
-                <div class="team-socials">
-                    <a href="mailto:smultip78@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Vacancy Announcement Section (Marketing & Client Relations Executive Only - Informational) -->
-    <section id="careers">
-        <div class="section-header">
-            <h2>Vacancy Announcement</h2>
-            <p>Current career opportunity at Swabhiman Multipurpose Pvt. Ltd., Kathmandu.</p>
-        </div>
-
-        <div class="vacancy-container">
-            <div class="vacancy-card">
-                <div class="vacancy-header">
-                    <div class="vacancy-info">
-                        <h3>Marketing & Client Relations Executive <span class="vacancy-badge">Open Position</span></h3>
-                    </div>
-                </div>
-
-                <div class="vacancy-meta">
-                    <span><i class="fa-solid fa-briefcase"></i> Full-Time</span>
-                    <span><i class="fa-solid fa-location-dot"></i> Anamnagar-32, Kathmandu</span>
-                    <span><i class="fa-solid fa-clock"></i> Experience: 1+ Year Preferred</span>
-                </div>
-
-                <div class="vacancy-info">
-                    <p>We are seeking a proactive and articulate <strong>Marketing & Client Relations Executive</strong> to manage corporate print & branding accounts, prepare client quotations, coordinate with our design and production teams, and expand business relationships across Kathmandu.</p>
-                </div>
-
-                <!-- Informational Application Box (No Modal/Apply Panel) -->
-                <div class="vacancy-email-box">
-                    <div class="vacancy-email-text">
-                        <h4><i class="fa-solid fa-envelope-open-text text-primary"></i> How to Apply</h4>
-                        <p>Interested candidates are requested to send their updated <strong>CV and supporting documents</strong> directly via email to <a href="mailto:smultip78@gmail.com?subject=Application%20for%20Marketing%20%26%20Client%20Relations%20Executive">smultip78@gmail.com</a> mentioning the position title in the subject line.</p>
-                    </div>
-                    <a href="mailto:smultip78@gmail.com?subject=Application%20for%20Marketing%20%26%20Client%20Relations%20Executive" class="btn btn-primary">
-                        <i class="fa-solid fa-paper-plane"></i> Send CV via Email
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Modal Lightbox for Gallery Detailed View -->
-    <div class="modal-overlay" id="projectModal">
-        <div class="modal-card">
-            <button class="modal-close" onclick="closeModal('projectModal')">&times;</button>
-            <img class="modal-img" id="m-img" src="" alt="Project Image">
-            <div>
-                <span class="badge" id="m-category">Category</span>
-                <h3 id="m-title" style="font-size: 1.6rem; font-weight: 800; margin: 0.5rem 0 1rem;">Title</h3>
-                <div style="background: var(--light); padding: 1.2rem; border-radius: 12px; margin-bottom: 1.2rem;">
-                    <p style="margin-bottom: 0.5rem;"><strong>Paper Stock:</strong> <span id="m-stock" style="color: var(--gray);">GSM</span></p>
-                    <p><strong>Special Finishing:</strong> <span id="m-finish" style="color: var(--gray);">Finishing</span></p>
-                </div>
-                <p style="color: var(--gray); font-size: 0.95rem; margin-bottom: 1.5rem;">Produced in-house at our Anamnagar, Kathmandu facility using precision CTP offset plates and digital presses.</p>
-                <a href="#contact" onclick="closeModal('projectModal')" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Request Similar Job Quote</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <div class="contact-grid">
-            <div>
-                <h3 style="font-size: 1.8rem; font-weight: 800; margin-bottom: 1rem;">Let's Build Your Vision</h3>
-                <p style="color: var(--gray); margin-bottom: 2rem;">Visit our office in Anamnagar, Kathmandu or request a price estimation online.</p>
-                
-                <div class="info-item">
-                    <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
-                    <div>
-                        <strong>Press Address</strong>
-                        <p style="color: var(--gray); font-size: 0.95rem;">Anamnagar-32, Kathmandu, Nepal</p>
-                    </div>
-                </div>
-                <div class="info-item">
-                    <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
-                    <div>
-                        <strong>Call / WhatsApp</strong>
-                        <p style="color: var(--gray); font-size: 0.95rem;">+977-9856080055, +977-9806590061</p>
-                    </div>
-                </div>
-                <div class="info-item">
-                    <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
-                    <div>
-                        <strong>Email Us</strong>
-                        <p style="color: var(--gray); font-size: 0.95rem;">smultip78@gmail.com</p>
-                    </div>
-                </div>
-            </div>
-
-            <div>
-                <form id="contactForm">
-                    <div class="form-group">
-                        <input type="text" placeholder="Full Name or Business Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Email Address" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="tel" placeholder="Phone Number / WhatsApp" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="quoteMessage" rows="4" placeholder="Job Specifications (e.g., Quantity, Page Count, Paper Stock, Box Dimensions)..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center;">Send Specification Request <i class="fa-solid fa-paper-plane"></i></button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Swabhiman Multipurpose Private Limited. All rights reserved.</p>
-    </footer>
-
-    <!-- Interactive JS Engine -->
-    <script>
-        // Mobile Menu Toggle
-        document.getElementById('mobileMenuBtn').addEventListener('click', () => {
-            document.getElementById('navLinks').classList.toggle('active');
-        });
-
-        // 1. Expand Service Details Toggle
-        function toggleService(id, btn) {
-            const el = document.getElementById(id);
-            const isVisible = el.classList.contains('active');
-            
-            document.querySelectorAll('.service-details').forEach(d => d.classList.remove('active'));
-            document.querySelectorAll('.service-expand-btn span').forEach(s => s.innerText = 'View Full Breakdown');
-            
-            if (!isVisible) {
-                el.classList.add('active');
-                btn.querySelector('span').innerText = 'Hide Details';
-            }
-        }
-
-        // Prefill Quote Form from Items Section
-        function prefillQuote(itemName) {
-            const msgBox = document.getElementById('quoteMessage');
-            msgBox.value = `I would like to request a quote for: ${itemName}.\nQuantity: \nAdditional Notes: `;
-        }
-
-        // 2. Interactive Workflow Step Switcher Data
-        const workflowData = {
-            1: {
-                title: '<i class="fa-solid fa-comments text-primary"></i> 1. Requirement & Strategy',
-                desc: 'We analyze your requirements, target audience, quantity needs, paper stock GSM, and packaging box dimensions to curate a cost-effective estimate.',
-                list: ['Free sample paper stock comparison', 'Structural box dimension strategy', 'Cost optimization plan'],
-                img: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80'
-            },
-            2: {
-                title: '<i class="fa-solid fa-pen-ruler text-primary"></i> 2. Graphic Design & Prototyping',
-                desc: 'Our design team prepares vector layouts, packaging die-lines, and digital 3D soft proofs for visual layout confirmation before printing.',
-                list: ['CMYK Color Profile Calibration', 'High-Resolution Vector Graphics', '3D Packaging Die-cut Mockup'],
-                img: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80'
-            },
-            3: {
-                title: '<i class="fa-solid fa-sliders text-primary"></i> 3. Pre-Press & CTP Plate Output',
-                desc: 'Computer-to-Plate (CTP) technology transfers artwork onto aluminum plates with micron-level precision to guarantee crisp print reproduction.',
-                list: ['Laser CTP Plate Thermal Imaging', 'Pantone Color Code Matching', 'Paper Stock Pre-Conditioning'],
-                img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80'
-            },
-            4: {
-                title: '<i class="fa-solid fa-print text-primary"></i> 4. High-Speed Offset & Digital Print',
-                desc: 'High-speed multi-color offset and digital presses execute your job with automated color density control and continuous quality monitoring.',
-                list: ['Automated Ink Density Measurement', 'Multi-Color Synchronized Printing', 'Low-Volume & High-Volume Flexibility'],
-                img: 'https://images.unsplash.com/photo-1562564018-723a61c8dbe3?auto=format&fit=crop&w=800&q=80'
-            },
-            5: {
-                title: '<i class="fa-solid fa-truck-ramp-box text-primary"></i> 5. Post-Press Finishing & Delivery',
-                desc: 'Precision binding, die-cutting, foil stamping, lamination, and quality inspection before prompt delivery across Nepal.',
-                list: ['Gloss/Matte Lamination & Foil Stamping', 'Perfect Binding & Die-Cut Folding', 'Quality Inspection & Doorstep Delivery'],
-                img: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80'
-            }
-        };
-
-        function switchWorkflowStep(stepNum) {
-            const tabs = document.querySelectorAll('.step-tab');
-            tabs.forEach((tab, index) => {
-                if (index + 1 === stepNum) {
-                    tab.classList.add('active');
-                } else {
-                    tab.classList.remove('active');
-                }
-            });
-
-            const data = workflowData[stepNum];
-            document.getElementById('wf-title').innerHTML = data.title;
-            document.getElementById('wf-desc').innerText = data.desc;
-            document.getElementById('wf-image').src = data.img;
-
-            const listEl = document.getElementById('wf-list');
-            listEl.innerHTML = data.list.map(item => `<li><i class="fa-solid fa-circle-check"></i> ${item}</li>`).join('');
-        }
-
-        // 3. Dynamic Gallery Filtering & Search
-        function filterGallery(category, btn) {
-            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-
-            const cards = document.querySelectorAll('.gallery-card');
-            cards.forEach(card => {
-                const cardCat = card.getAttribute('data-category');
-                if (category === 'all' || cardCat === category) {
-                    card.style.display = 'block';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        }
-
-        function searchGallery() {
-            const query = document.getElementById('gallerySearch').value.toLowerCase();
-            const cards = document.querySelectorAll('.gallery-card');
-
-            cards.forEach(card => {
-                const title = card.getAttribute('data-title').toLowerCase();
-                if (title.includes(query)) {
-                    card.style.display = 'block';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        }
-
-        // 4. Gallery Modal Lightbox
-        function openModal(title, category, stock, finish, img) {
-            document.getElementById('m-title').innerText = title;
-            document.getElementById('m-category').innerText = category;
-            document.getElementById('m-stock').innerText = stock;
-            document.getElementById('m-finish').innerText = finish;
-            document.getElementById('m-img').src = img;
-            document.getElementById('projectModal').classList.add('active');
-        }
-
-        function closeModal(modalId) {
-            document.getElementById(modalId).classList.remove('active');
-        }
-
-        // Close modals on outside click
-        window.addEventListener('click', (e) => {
-            if (e.target.classList.contains('modal-overlay')) {
-                e.target.classList.remove('active');
-            }
-        });
-
-        // Form Submit Notice
-        document.getElementById('contactForm').addEventListener('submit', (e) => {
-            e.preventDefault();
-            alert('Thank you! Your project specification request has been submitted to Swabhiman Multipurpose Pvt. Ltd.');
-            e.target.reset();
-        });
-    </script>
-</body>
-</html>
